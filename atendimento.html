@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template - Utilizar como modelo</title>
+    <link rel="stylesheet" href="base.css">
+
+    <style>
+        table {
+            
+            border: 3px solid rgb(0, 0, 0);
+            border-radius: 10px;
+            height: 110px;
+        }
+
+        table thead tr {
+            color: rgb(0, 247, 255);
+            background-color: blue;
+        }
+
+        table tbody tr {
+            color: rgb(255, 255, 255);
+            background-color: gray;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <!-- Aqui vai o seu menu -->
+            <ul>
+                <li><a href="Principal.html">Página Principal</a></li>
+                <li><a href="sobre.html">Sobre a clínica</a></li>
+                <li><a href="#">Horário de atendimento</a></li>
+                <li><a href="contato.html">contato</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                <img src="https://img.freepik.com/vetores-gratis/veterinario-com-muitos-tipos-de-animais_1308-65733.jpg?semt=ais_hybrid&w=740&q=80" style="width: 50px; margin: 40px 10px;">
+            </div>
+    
+            <div class="content">
+                <h1 align="center">Horarios de Atendimento</h1>
+                <table width="400" align="center" cellspacing="0">
+                    <thead>
+                        <tr>
+                            <th>
+                              Dia da semana
+                            </th>
+                            <th>Horario de Atendimento</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>
+                                Segunda a sexta
+                            </td>
+                            <td>
+                                08:00 às 18:00
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                Sábado
+                            </td>
+                            <td>
+                                08:00 às 13:00
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Domingo</td>
+                            <td>Plantão Emergêncial</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+    
+            <div class="footer">
+                <img src="https://img.freepik.com/vetores-gratis/veterinario-com-muitos-tipos-de-animais_1308-65733.jpg?semt=ais_hybrid&w=740&q=80" style="width: 50px; margin: 40px 10px;">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
